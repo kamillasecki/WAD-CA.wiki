@@ -1,3 +1,5 @@
+<<21/10/2015>>
+
 Finally I managed to get a code to display the table of funds:
 
 `          fundNum = manager[i].children.length;`
